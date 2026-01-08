@@ -1,0 +1,38 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__exa__web_search_exa",
+      "Bash(chmod:*)",
+      "Bash(ls:*)",
+      "Bash(./list-accounts.sh:*)",
+      "Bash(./list-folders.sh:*)",
+      "Bash(./list-notes.sh:*)",
+      "Bash(./get-note.sh:*)",
+      "Bash(./search-notes.sh:*)",
+      "Bash(./create-note-md.sh:*)",
+      "Bash(./create-note.sh:*)",
+      "Bash(./setup-shortcut.sh:*)",
+      "Bash(./rename-note.sh:*)",
+      "Bash(./copy-note.sh:*)",
+      "Bash(./move-note.sh:*)",
+      "Bash(./delete-note.sh:*)",
+      "Bash(xargs:*)",
+      "Bash(./create-folder.sh:*)",
+      "Bash(./get-note-meta.sh:*)",
+      "Bash(./export-note.sh:*)",
+      "Bash(./list-attachments.sh:*)",
+      "Bash(./rename-folder.sh:*)",
+      "Bash(./delete-folder.sh:*)",
+      "Bash(./add-attachment.sh:*)",
+      "Bash(cat:*)",
+      "Bash(claude plugin install:*)",
+      "Bash(claude plugin list:*)",
+      "Bash(claude plugin --help:*)",
+      "Bash(claude plugin validate:*)",
+      "Bash(/Users/leetao/workspace/claude-local-plugins/apple-note-plugin/.claude-plugin/skills/apple-note/scripts/list-notes.sh:*)",
+      "Bash(/Users/leetao/workspace/claude-local-plugins/apple-note-plugin/.claude-plugin/skills/apple-note/scripts/batch-delete.sh:*)",
+      "Bash(/Users/leetao/workspace/claude-local-plugins/apple-note-plugin/.claude-plugin/skills/apple-note/scripts/delete-note.sh:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}

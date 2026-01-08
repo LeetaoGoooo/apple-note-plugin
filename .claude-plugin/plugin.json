@@ -1,0 +1,7 @@
+{
+  "name": "apple-note-plugin",
+  "version": "0.1.0",
+  "description": "A Claude plugin for interacting with Apple Notes",
+  "author": "leetao",
+  "license": "MIT"
+}
